@@ -1,7 +1,6 @@
 Continuous Integration:
 
-Build Status
-
+Build Status:
  
 [![All](https://github.com/bielus/ncs-fund/actions/workflows/all.yml/badge.svg)](https://github.com/bielus/ncs-fund/actions/workflows/all.yml)
 
