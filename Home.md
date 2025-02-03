@@ -1,6 +1,6 @@
 Continuous Integration:
 
-Build Status:
+Build Status (nRF Connect SDK v2.9.0):
  
 [![All](https://github.com/bielus/ncs-fund/actions/workflows/all.yml/badge.svg)](https://github.com/bielus/ncs-fund/actions/workflows/all.yml)
 
