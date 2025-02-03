@@ -1,8 +1,6 @@
 CI status:
 
-[![All](https://github.com/bielus/ncs-fund/actions/workflows/all.yml/badge.svg)](https://github.com/bielus/ncs-fund/actions/workflows/all.yml)
-
-[![Lesson2](https://github.com/bielus/ncs-fund/actions/workflows/lesson2.yml/badge.svg?branch=test_ci_docker)](https://github.com/bielus/ncs-fund/actions/workflows/lesson2.yml)
+[![All](https://github.com/bielus/ncs-fund/actions/workflows/all.yml/badge.svg)](https://github.com/bielus/ncs-fund/actions/workflows/all.yml) [![Lesson2](https://github.com/bielus/ncs-fund/actions/workflows/lesson2.yml/badge.svg?branch=test_ci_docker)](https://github.com/bielus/ncs-fund/actions/workflows/lesson2.yml)
 
 [![Lesson3](https://github.com/bielus/ncs-fund/actions/workflows/lesson3.yml/badge.svg)](https://github.com/bielus/ncs-fund/actions/workflows/lesson3.yml)
 
